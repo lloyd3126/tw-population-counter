@@ -1,24 +1,5 @@
 [
   {
-    "month": "2025-10",
-    "rocMonth": "11410",
-    "populationTotal": 23310853,
-    "populationMale": 11470704,
-    "populationFemale": 11840149,
-    "births": 9458,
-    "deaths": 15908,
-    "naturalChange": -6450,
-    "marriages": 10735,
-    "divorces": 4511,
-    "momChange": null,
-    "yoyChange": null,
-    "sources": {
-      "populationDataset": "77145",
-      "vitalDataset": "131135"
-    },
-    "updatedAt": "2026-11-01T09:16:44.036Z"
-  },
-  {
     "month": "2025-11",
     "rocMonth": "11411",
     "populationTotal": 23306085,
@@ -29,13 +10,13 @@
     "naturalChange": -6825,
     "marriages": 8586,
     "divorces": 4066,
-    "momChange": -4768,
+    "momChange": null,
     "yoyChange": null,
     "sources": {
       "populationDataset": "77145",
       "vitalDataset": "131135"
     },
-    "updatedAt": "2026-04-14T02:30:00.285Z"
+    "updatedAt": "2026-12-01T19:17:26.681Z"
   },
   {
     "month": "2025-12",
@@ -239,11 +220,30 @@
     "marriages": 7598,
     "divorces": 4041,
     "momChange": -9251,
-    "yoyChange": -106853,
+    "yoyChange": null,
     "sources": {
       "populationDataset": "77145",
       "vitalDataset": "131135"
     },
-    "updatedAt": "2026-11-11T09:27:20.968Z"
+    "updatedAt": "2026-12-01T19:17:26.681Z"
+  },
+  {
+    "month": "2026-11",
+    "rocMonth": "11511",
+    "populationTotal": 0,
+    "populationMale": 0,
+    "populationFemale": 0,
+    "births": 0,
+    "deaths": 0,
+    "naturalChange": 0,
+    "marriages": 0,
+    "divorces": 0,
+    "momChange": -23204000,
+    "yoyChange": -23306085,
+    "sources": {
+      "populationDataset": "77145",
+      "vitalDataset": "131135"
+    },
+    "updatedAt": "2026-12-01T19:17:26.681Z"
   }
 ]
